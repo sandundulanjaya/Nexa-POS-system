@@ -1,0 +1,233 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\tmsan\\Desktop\\NexaPOS\\NexaPOS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{5EE6C4E1-B5AD-4FBE-BDE6-FEAE3BAF5C21}|NexaPOS\\NexaPOS.csproj|c:\\users\\tmsan\\desktop\\nexapos\\nexapos\\nexapos\\discountform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5EE6C4E1-B5AD-4FBE-BDE6-FEAE3BAF5C21}|NexaPOS\\NexaPOS.csproj|solutionrelative:nexapos\\discountform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EE6C4E1-B5AD-4FBE-BDE6-FEAE3BAF5C21}|NexaPOS\\NexaPOS.csproj|c:\\users\\tmsan\\desktop\\nexapos\\nexapos\\nexapos\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5EE6C4E1-B5AD-4FBE-BDE6-FEAE3BAF5C21}|NexaPOS\\NexaPOS.csproj|solutionrelative:nexapos\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EE6C4E1-B5AD-4FBE-BDE6-FEAE3BAF5C21}|NexaPOS\\NexaPOS.csproj|c:\\users\\tmsan\\desktop\\nexapos\\nexapos\\nexapos\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5EE6C4E1-B5AD-4FBE-BDE6-FEAE3BAF5C21}|NexaPOS\\NexaPOS.csproj|solutionrelative:nexapos\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EE6C4E1-B5AD-4FBE-BDE6-FEAE3BAF5C21}|NexaPOS\\NexaPOS.csproj|c:\\users\\tmsan\\desktop\\nexapos\\nexapos\\nexapos\\settleapaymentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5EE6C4E1-B5AD-4FBE-BDE6-FEAE3BAF5C21}|NexaPOS\\NexaPOS.csproj|solutionrelative:nexapos\\settleapaymentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EE6C4E1-B5AD-4FBE-BDE6-FEAE3BAF5C21}|NexaPOS\\NexaPOS.csproj|C:\\Users\\tmsan\\Desktop\\NexaPOS\\NexaPOS\\nexapos\\settleapaymentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5EE6C4E1-B5AD-4FBE-BDE6-FEAE3BAF5C21}|NexaPOS\\NexaPOS.csproj|solutionrelative:nexapos\\settleapaymentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EE6C4E1-B5AD-4FBE-BDE6-FEAE3BAF5C21}|NexaPOS\\NexaPOS.csproj|C:\\Users\\tmsan\\Desktop\\NexaPOS\\NexaPOS\\nexapos\\discountform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5EE6C4E1-B5AD-4FBE-BDE6-FEAE3BAF5C21}|NexaPOS\\NexaPOS.csproj|solutionrelative:nexapos\\discountform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EE6C4E1-B5AD-4FBE-BDE6-FEAE3BAF5C21}|NexaPOS\\NexaPOS.csproj|c:\\users\\tmsan\\desktop\\nexapos\\nexapos\\nexapos\\usermoduleform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5EE6C4E1-B5AD-4FBE-BDE6-FEAE3BAF5C21}|NexaPOS\\NexaPOS.csproj|solutionrelative:nexapos\\usermoduleform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EE6C4E1-B5AD-4FBE-BDE6-FEAE3BAF5C21}|NexaPOS\\NexaPOS.csproj|C:\\Users\\tmsan\\Desktop\\NexaPOS\\NexaPOS\\nexapos\\usermoduleform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5EE6C4E1-B5AD-4FBE-BDE6-FEAE3BAF5C21}|NexaPOS\\NexaPOS.csproj|solutionrelative:nexapos\\usermoduleform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EE6C4E1-B5AD-4FBE-BDE6-FEAE3BAF5C21}|NexaPOS\\NexaPOS.csproj|c:\\users\\tmsan\\desktop\\nexapos\\nexapos\\nexapos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{5EE6C4E1-B5AD-4FBE-BDE6-FEAE3BAF5C21}|NexaPOS\\NexaPOS.csproj|solutionrelative:nexapos\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EE6C4E1-B5AD-4FBE-BDE6-FEAE3BAF5C21}|NexaPOS\\NexaPOS.csproj|C:\\Users\\tmsan\\Desktop\\NexaPOS\\NexaPOS\\nexapos\\quantity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5EE6C4E1-B5AD-4FBE-BDE6-FEAE3BAF5C21}|NexaPOS\\NexaPOS.csproj|solutionrelative:nexapos\\quantity.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EE6C4E1-B5AD-4FBE-BDE6-FEAE3BAF5C21}|NexaPOS\\NexaPOS.csproj|C:\\Users\\tmsan\\Desktop\\NexaPOS\\NexaPOS\\nexapos\\searchproducts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5EE6C4E1-B5AD-4FBE-BDE6-FEAE3BAF5C21}|NexaPOS\\NexaPOS.csproj|solutionrelative:nexapos\\searchproducts.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EE6C4E1-B5AD-4FBE-BDE6-FEAE3BAF5C21}|NexaPOS\\NexaPOS.csproj|C:\\Users\\tmsan\\Desktop\\NexaPOS\\NexaPOS\\nexapos\\confirmpaymentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5EE6C4E1-B5AD-4FBE-BDE6-FEAE3BAF5C21}|NexaPOS\\NexaPOS.csproj|solutionrelative:nexapos\\confirmpaymentform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{5EE6C4E1-B5AD-4FBE-BDE6-FEAE3BAF5C21}|NexaPOS\\NexaPOS.csproj|C:\\Users\\tmsan\\Desktop\\NexaPOS\\NexaPOS\\nexapos\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{5EE6C4E1-B5AD-4FBE-BDE6-FEAE3BAF5C21}|NexaPOS\\NexaPOS.csproj|solutionrelative:nexapos\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 250,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "SettleaPaymentForm.cs",
+              "DocumentMoniker": "C:\\Users\\tmsan\\Desktop\\NexaPOS\\NexaPOS\\NexaPOS\\SettleaPaymentForm.cs",
+              "RelativeDocumentMoniker": "NexaPOS\\SettleaPaymentForm.cs",
+              "ToolTip": "C:\\Users\\tmsan\\Desktop\\NexaPOS\\NexaPOS\\NexaPOS\\SettleaPaymentForm.cs",
+              "RelativeToolTip": "NexaPOS\\SettleaPaymentForm.cs",
+              "ViewState": "AQIAACQAAAAAAAAAAAAowCIAAAAMAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-15T04:41:48.074Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "DiscountForm.cs",
+              "DocumentMoniker": "C:\\Users\\tmsan\\Desktop\\NexaPOS\\NexaPOS\\NexaPOS\\DiscountForm.cs",
+              "RelativeDocumentMoniker": "NexaPOS\\DiscountForm.cs",
+              "ToolTip": "C:\\Users\\tmsan\\Desktop\\NexaPOS\\NexaPOS\\NexaPOS\\DiscountForm.cs",
+              "RelativeToolTip": "NexaPOS\\DiscountForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-15T04:41:33.072Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UserModuleForm.cs",
+              "DocumentMoniker": "C:\\Users\\tmsan\\Desktop\\NexaPOS\\NexaPOS\\NexaPOS\\UserModuleForm.cs",
+              "RelativeDocumentMoniker": "NexaPOS\\UserModuleForm.cs",
+              "ToolTip": "C:\\Users\\tmsan\\Desktop\\NexaPOS\\NexaPOS\\NexaPOS\\UserModuleForm.cs",
+              "RelativeToolTip": "NexaPOS\\UserModuleForm.cs",
+              "ViewState": "AQIAACgAAAAAAAAAAAAqwGgAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-15T04:40:20.613Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "C:\\Users\\tmsan\\Desktop\\NexaPOS\\NexaPOS\\NexaPOS\\Form1.cs",
+              "RelativeDocumentMoniker": "NexaPOS\\Form1.cs",
+              "ToolTip": "C:\\Users\\tmsan\\Desktop\\NexaPOS\\NexaPOS\\NexaPOS\\Form1.cs",
+              "RelativeToolTip": "NexaPOS\\Form1.cs",
+              "ViewState": "AQIAABgBAAAAAAAAAAAAwK0AAAAgAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-15T04:11:58.54Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\tmsan\\Desktop\\NexaPOS\\NexaPOS\\NexaPOS\\Program.cs",
+              "RelativeDocumentMoniker": "NexaPOS\\Program.cs",
+              "ToolTip": "C:\\Users\\tmsan\\Desktop\\NexaPOS\\NexaPOS\\NexaPOS\\Program.cs",
+              "RelativeToolTip": "NexaPOS\\Program.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAkAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-15T02:04:11.854Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UserModuleForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\tmsan\\Desktop\\NexaPOS\\NexaPOS\\NexaPOS\\UserModuleForm.cs",
+              "RelativeDocumentMoniker": "NexaPOS\\UserModuleForm.cs",
+              "ToolTip": "C:\\Users\\tmsan\\Documents\\3rd Year\\Project\\BECS 31242 Visual Studio Project\\NexaPOS\\NexaPOS\\NexaPOS\\UserModuleForm.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\Documents\\3rd Year\\Project\\BECS 31242 Visual Studio Project\\NexaPOS\\NexaPOS\\NexaPOS\\UserModuleForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-15T01:50:07.854Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SettleaPaymentForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\tmsan\\Desktop\\NexaPOS\\NexaPOS\\NexaPOS\\SettleaPaymentForm.cs",
+              "RelativeDocumentMoniker": "NexaPOS\\SettleaPaymentForm.cs",
+              "ToolTip": "C:\\Users\\tmsan\\Documents\\3rd Year\\Project\\BECS 31242 Visual Studio Project\\NexaPOS\\NexaPOS\\NexaPOS\\SettleaPaymentForm.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\Documents\\3rd Year\\Project\\BECS 31242 Visual Studio Project\\NexaPOS\\NexaPOS\\NexaPOS\\SettleaPaymentForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-15T01:50:03.426Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Quantity.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\tmsan\\Desktop\\NexaPOS\\NexaPOS\\NexaPOS\\Quantity.cs",
+              "RelativeDocumentMoniker": "NexaPOS\\Quantity.cs",
+              "ToolTip": "C:\\Users\\tmsan\\Documents\\3rd Year\\Project\\BECS 31242 Visual Studio Project\\NexaPOS\\NexaPOS\\NexaPOS\\Quantity.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\Documents\\3rd Year\\Project\\BECS 31242 Visual Studio Project\\NexaPOS\\NexaPOS\\NexaPOS\\Quantity.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-15T01:49:53.653Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "LoginForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\tmsan\\Desktop\\NexaPOS\\NexaPOS\\NexaPOS\\LoginForm.cs",
+              "RelativeDocumentMoniker": "NexaPOS\\LoginForm.cs",
+              "ToolTip": "C:\\Users\\tmsan\\Documents\\3rd Year\\Project\\BECS 31242 Visual Studio Project\\NexaPOS\\NexaPOS\\NexaPOS\\LoginForm.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\Documents\\3rd Year\\Project\\BECS 31242 Visual Studio Project\\NexaPOS\\NexaPOS\\NexaPOS\\LoginForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-15T01:49:50.341Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DiscountForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\tmsan\\Desktop\\NexaPOS\\NexaPOS\\NexaPOS\\DiscountForm.cs",
+              "RelativeDocumentMoniker": "NexaPOS\\DiscountForm.cs",
+              "ToolTip": "C:\\Users\\tmsan\\Documents\\3rd Year\\Project\\BECS 31242 Visual Studio Project\\NexaPOS\\NexaPOS\\NexaPOS\\DiscountForm.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\Documents\\3rd Year\\Project\\BECS 31242 Visual Studio Project\\NexaPOS\\NexaPOS\\NexaPOS\\DiscountForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-15T01:49:34.545Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ConfirmPaymentForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\tmsan\\Desktop\\NexaPOS\\NexaPOS\\NexaPOS\\ConfirmPaymentForm.cs",
+              "RelativeDocumentMoniker": "NexaPOS\\ConfirmPaymentForm.cs",
+              "ToolTip": "C:\\Users\\tmsan\\Documents\\3rd Year\\Project\\BECS 31242 Visual Studio Project\\NexaPOS\\NexaPOS\\NexaPOS\\ConfirmPaymentForm.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\Documents\\3rd Year\\Project\\BECS 31242 Visual Studio Project\\NexaPOS\\NexaPOS\\NexaPOS\\ConfirmPaymentForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-15T01:49:31.19Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SearchProducts.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\tmsan\\Desktop\\NexaPOS\\NexaPOS\\NexaPOS\\SearchProducts.cs",
+              "RelativeDocumentMoniker": "NexaPOS\\SearchProducts.cs",
+              "ToolTip": "C:\\Users\\tmsan\\Documents\\3rd Year\\Project\\BECS 31242 Visual Studio Project\\NexaPOS\\NexaPOS\\NexaPOS\\SearchProducts.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\Documents\\3rd Year\\Project\\BECS 31242 Visual Studio Project\\NexaPOS\\NexaPOS\\NexaPOS\\SearchProducts.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-15T01:48:46.736Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\tmsan\\Desktop\\NexaPOS\\NexaPOS\\NexaPOS\\Form1.cs",
+              "RelativeDocumentMoniker": "NexaPOS\\Form1.cs",
+              "ToolTip": "C:\\Users\\tmsan\\Desktop\\NexaPOS\\NexaPOS\\NexaPOS\\Form1.cs [Design]",
+              "RelativeToolTip": "NexaPOS\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-14T14:51:36.745Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
